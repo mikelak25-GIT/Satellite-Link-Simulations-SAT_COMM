@@ -1,0 +1,5 @@
+# MATLAB autosave and temporary files
+*.asv
+*.autosave
+*.m~
+slprj/
